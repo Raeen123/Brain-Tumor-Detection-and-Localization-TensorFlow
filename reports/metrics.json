@@ -1,0 +1,10 @@
+{
+  "AUC": 0.9998,
+  "Sensitivity": 0.9523,
+  "Specificity": 1.0,
+  "Mean IoU": 0.5308,
+  "Recall at IoU 0.5": 0.5709,
+  "Grad-CAM pointing game": 0.39,
+  "threshold": 0.9876842498779297,
+  "temperature": 1.3260926951979861
+}
